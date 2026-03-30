@@ -1,0 +1,5 @@
+{
+  "name": "Ideaflux AI Admin Dashboard",
+  "description": "Secure admin dashboard for managing Ideaflux AI activation keys and users.",
+  "requestFramePermissions": []
+}
